@@ -1,0 +1,20 @@
+body{
+	width: 100%;
+	height: auto;
+	display: block;
+	overflow-x:hidden;
+}
+section{
+	width: 100vw;
+	height: 250px;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+}
+section .textimg{
+	position: absolute;
+}
+section h1{
+	font-size: 100px;
+	mix-blend-mode: overlay;
+}
